@@ -31,4 +31,4 @@ AI-Assisted Development
 
 If you are ready let us go to [Assignment 4](./03-Assignment-4/README.md)
 
-[Home](../README.md) | [Previous: Week 3](../Week-3/README.md)
+[Home](../README.md)
