@@ -47,4 +47,4 @@ Auth: JWT & OAuth (Securing the API, Login with Google/GitHub)
 
 If you are ready let us go to [Assignment 3](./06-Assignment-3/README.md)
 
-[Home](../README.md) | [Next: Week 4]()
+[Home](../README.md) | [Next: Week 4](../Week-4/README.md)
