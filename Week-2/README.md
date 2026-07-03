@@ -35,4 +35,4 @@ If you are ready. [Assignment 2!!!→](./03-Assignment/README.md)
 
 ---
 
-[Home](../README.md) | [Next: Week 3]()
+[Home](../README.md) | [Next: Week 3](../Week-3/README.md)
